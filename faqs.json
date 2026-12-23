@@ -1,0 +1,112 @@
+[
+  {
+    "category": "College admission",
+    "question": "How do I apply for admission to Greenfield College?",
+    "variations": [
+      "When does admission open?",
+      "What is the admission process?",
+      "How can I apply to the college?",
+      "What documents are needed for admission?"
+    ],
+    "answer": "Applications for the 2026–2027 academic year open on April 1, 2026. Apply through the Admissions page at www.greenfield.example/admissions. Submit your completed application, previous school transcripts, a photo ID, and two recent passport-size photos. The admissions office will contact applicants about interviews and decisions."
+  },
+  {
+    "category": "Courses offered",
+    "question": "What courses and degree programs does the college offer?",
+    "variations": [
+      "Which courses can I study?",
+      "What programs are available?",
+      "Do you offer computer science?",
+      "What majors are there?"
+    ],
+    "answer": "Greenfield College offers undergraduate programs in Computer Science, Business Administration, Biology, English Literature, and Mechanical Engineering. Program details and entry requirements are available from the Academic Office."
+  },
+  {
+    "category": "Fee structure",
+    "question": "What is the fee structure and how much is tuition?",
+    "variations": [
+      "How much are the college fees?",
+      "What does tuition cost?",
+      "Can I pay fees in installments?",
+      "Are there extra course charges?"
+    ],
+    "answer": "Sample annual tuition is $8,000 for most undergraduate programs. Lab-based programs may have an additional $400 materials fee. Fees can be paid at the start of each semester or in two installments. These sample amounts are for demonstration only; contact the Finance Office for a current fee schedule."
+  },
+  {
+    "category": "College timings",
+    "question": "What are the college timings and office hours?",
+    "variations": [
+      "When does the college open?",
+      "What time do classes start and finish?",
+      "Is the campus open on weekends?",
+      "What are the office hours?"
+    ],
+    "answer": "Regular classes run Monday through Friday, 8:30 a.m. to 4:00 p.m. The main administrative office is open from 9:00 a.m. to 5:00 p.m. The campus is generally closed on public holidays."
+  },
+  {
+    "category": "Examination details",
+    "question": "When are examinations held and how do I find the exam schedule?",
+    "variations": [
+      "How do exams work?",
+      "Where can I see the exam timetable?",
+      "When are semester exams?",
+      "What is the examination policy?"
+    ],
+    "answer": "Most programs have midterm assessments around week 8 and final examinations during the last two weeks of each semester. The Examination Office publishes the confirmed timetable on the student portal at least three weeks before exams."
+  },
+  {
+    "category": "Attendance rules",
+    "question": "What is the minimum attendance requirement?",
+    "variations": [
+      "How many classes may I miss?",
+      "What are the attendance rules?",
+      "Can I take an exam with low attendance?",
+      "How do I report an absence?"
+    ],
+    "answer": "Students are expected to attend at least 75% of scheduled classes in each course to be eligible for final examinations. If illness or an emergency affects attendance, notify your instructor and the Student Services Office as soon as possible."
+  },
+  {
+    "category": "Library facilities",
+    "question": "What library facilities and opening hours are available?",
+    "variations": [
+      "When is the library open?",
+      "Can students borrow books?",
+      "Does the library have computers or study rooms?",
+      "How many books can I check out?"
+    ],
+    "answer": "The campus library is open Monday to Friday, 8:00 a.m. to 8:00 p.m., and Saturday, 9:00 a.m. to 2:00 p.m. Students can borrow up to five books for two weeks and use computers, quiet study areas, and group study rooms."
+  },
+  {
+    "category": "Scholarships",
+    "question": "Are scholarships or financial aid available?",
+    "variations": [
+      "How can I apply for a scholarship?",
+      "Does the college offer financial assistance?",
+      "Are there merit scholarships?",
+      "When is the scholarship deadline?"
+    ],
+    "answer": "Greenfield College offers merit-based scholarships and need-based financial aid. Submit the scholarship application and supporting documents by June 30, 2026. Awards depend on eligibility and available funding. Contact the Financial Aid Office for details."
+  },
+  {
+    "category": "Hostel facilities",
+    "question": "Does the college have hostel or student housing facilities?",
+    "variations": [
+      "Is accommodation available on campus?",
+      "How do I apply for a hostel room?",
+      "What facilities are included in the hostel?",
+      "How much does student housing cost?"
+    ],
+    "answer": "On-campus accommodation is available in shared and single rooms, subject to availability. The residence includes furnished rooms, Wi-Fi, shared kitchens, laundry facilities, and 24-hour residence staff. Apply through Student Housing after receiving an admission offer; room and meal-plan charges are listed separately."
+  },
+  {
+    "category": "Contact information",
+    "question": "How can I contact the college?",
+    "variations": [
+      "What is the college phone number and email?",
+      "Where is the college located?",
+      "How do I reach the admissions office?",
+      "What is the college address?"
+    ],
+    "answer": "Greenfield College is located at 100 Campus Road, Sample City. Call the main office at +1 (555) 010-2030 or email admissions@greenfield.example. Office hours are Monday to Friday, 9:00 a.m. to 5:00 p.m. This is fictional sample contact information."
+  }
+]
